@@ -1,0 +1,6 @@
+{
+  "name": "Urooj Awais",
+  "description": "Contemporary luxury clothing house offering artisanal pret, tailored menswear, formal ensembles, and handloom essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
